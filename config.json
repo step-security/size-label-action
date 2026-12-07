@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "pascalgn/size-label-action",
+    "synced_tag": "v0.5.7",
+    "synced_commit": "56b489b027932ec0cf60438a1a5f1a19c8fc71ff",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.19.0",
+    "node_version": "24",
+    "script": "compile"
+  }
+}
